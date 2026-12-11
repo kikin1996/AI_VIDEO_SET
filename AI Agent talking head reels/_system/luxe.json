@@ -1,0 +1,36 @@
+{
+ "_popis": "Prepis VBF Luxe Title Packu (DaVinci). Jeden animacni motor: prichod/odchod (delka s, krivka), zrcadleni odchodu, moduly start->klid->konec, specialni efekty. Cte reel.py (luxe.py) i stranka navrh. Krivky = Bezier klice [x, y, LH dx, LH dy, RH dx, RH dy] presne z packu.",
+ "krivky": {
+  "fast":    [[0,0,0,0,0,0.99095],[1,1,-0.80720,0,0,0]],
+  "slow":    [[0,0,0,0,0,0.99996],[1,1,-0.33206,0,0,0]],
+  "back":    [[0,0,0,0,0.17394,1.49876],[1,1,-0.42411,0,0,0]],
+  "elastic": [[0,0,0,0,0.02583,0.618],[0.2,1.5,-0.09583,0,0.09583,0],[0.4,0.75,-0.09583,0,0.09583,0],[0.6,1.05,-0.09583,0,0.09583,0],[0.8,0.97,-0.09483,-0.02756,0.09292,0.027],[1,1,-0.09583,0,0,0]],
+  "linear":  [[0,0,0,0,0.3333,0.3333],[1,1,-0.3333,-0.3333,0,0]]
+ },
+ "zaklad": {
+  "in":  {"on": 1, "delka": 0.55, "zpozdeni": 0, "krivka": "fast"},
+  "out": {"on": 1, "delka": 0.32, "zpozdeni": 0, "krivka": "fast"},
+  "zrcadlo": 1,
+  "moduly": {
+   "proklad":  {"on": 0, "start": 1.21, "end": 0.5},
+   "velikost": {"on": 0, "start": 0.67, "end": 0.67},
+   "posun":    {"on": 0, "start": 76, "smer": -90, "end": 108, "smer_out": -90},
+   "rotace":   {"on": 0, "start": 45, "end": -45},
+   "kryti":    {"on": 1, "start": 0, "end": 0},
+   "blur":     {"on": 0, "start": 0.5, "end": 0.5}
+  },
+  "follower": {"on": 0, "poradi": "lr", "poradi_out": "rl", "zpozdeni": 8},
+  "write":    {"on": 0, "smer": "lr", "smer_out": "rl"},
+  "flicker":  {"on": 0, "sila": 1},
+  "lesk":     {"on": 1, "zpozdeni": 0.22, "delka": 0.75, "uhel": -34, "sirka": 0.1, "mekkost": 0.32}
+ },
+ "sablony": {
+  "tracking": {"moduly": {"proklad": {"on": 1}}},
+  "slide":    {"moduly": {"posun": {"on": 1}}},
+  "follower": {"moduly": {"posun": {"on": 1}}, "follower": {"on": 1}},
+  "write":    {"moduly": {"kryti": {"on": 0}}, "write": {"on": 1}},
+  "flicker":  {"moduly": {"kryti": {"on": 0}}, "flicker": {"on": 1}},
+  "shine":    {"moduly": {"posun": {"on": 1}}, "lesk": {"on": 1, "zpozdeni": 0.25, "delka": 1.5, "uhel": -33.91, "sirka": 0.2, "mekkost": 0.38}},
+  "count":    {"moduly": {"velikost": {"on": 1}}}
+ }
+}

@@ -1,0 +1,22 @@
+# videa a projekty (velké soubory, osobní údaje klientů)
+/*/
+!/_system/
+!/.claude/
+# zvuky: licence neověřená, nepublikovat
+_system/hudba/
+_system/sfx/
+__pycache__/
+.DS_Store
+*.mp4
+*.mov
+*.wav
+.cache/
+
+# skilly
+!/skilly/
+
+# python prostredi
+.venv/
+
+# API klice (nikdy do gitu)
+_system/klice.env

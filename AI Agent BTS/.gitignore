@@ -1,0 +1,11 @@
+# render a mezivýsledky
+**/.cache/
+**/vystup/
+__pycache__/
+*.pyc
+# média se do gitu nedávají (originály jsou na disku Elements)
+*.mp4
+*.mov
+*.mp3
+*.wav
+.claude/settings.local.json
